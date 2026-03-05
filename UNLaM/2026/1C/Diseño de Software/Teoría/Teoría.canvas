@@ -1,0 +1,18 @@
+{
+	"nodes":[
+		{"id":"4c13c296ba74787f","x":-420,"y":-300,"width":400,"height":400,"type":"file","file":"UNLaM/2026/1C/Diseño de Software/Teoría/Ingeniería de SW.md"},
+		{"id":"de5be2ddf0d5b7a8","x":40,"y":-300,"width":400,"height":400,"type":"file","file":"UNLaM/2026/1C/Diseño de Software/Teoría/Proceso Unificado - Rational Unified Process (RUP).md"},
+		{"id":"35b81b9de0ea6ce8","x":520,"y":-300,"width":400,"height":400,"type":"file","file":"UNLaM/2026/1C/Diseño de Software/Teoría/Flujos de Trabajo.md"},
+		{"id":"f7e4f7d2262debd1","x":-420,"y":160,"width":400,"height":400,"type":"file","file":"UNLaM/2026/1C/Diseño de Software/Teoría/Calidad.md"},
+		{"id":"5b3df08d089e29c4","x":40,"y":160,"width":400,"height":400,"type":"file","file":"UNLaM/2026/1C/Diseño de Software/Teoría/Conceptos de Diseño.md"},
+		{"id":"bc3ca8012a0ff1ff","x":520,"y":160,"width":400,"height":400,"type":"file","file":"UNLaM/2026/1C/Diseño de Software/Teoría/Métodos Ágiles.md"},
+		{"id":"30d5ec8b63025280","x":-420,"y":640,"width":400,"height":400,"type":"file","file":"UNLaM/2026/1C/Diseño de Software/Teoría/Interfaz de usuario.md"},
+		{"id":"0a00406be2649045","x":40,"y":640,"width":400,"height":400,"type":"file","file":"UNLaM/2026/1C/Diseño de Software/Teoría/STR (Sistema de Tiempo Real).md"},
+		{"id":"89d248f00b248975","x":520,"y":640,"width":400,"height":400,"type":"file","file":"UNLaM/2026/1C/Diseño de Software/Teoría/TESTING.md"},
+		{"id":"5b9b3c9099de06a6","x":-420,"y":1120,"width":400,"height":400,"type":"file","file":"UNLaM/2026/1C/Diseño de Software/Teoría/SOA (Arquitectura Orientada a Servicios).md"},
+		{"id":"195a36c6a214fc94","x":40,"y":1120,"width":400,"height":400,"type":"file","file":"UNLaM/2026/1C/Diseño de Software/Teoría/UML.md"},
+		{"id":"defbd09e1522c2d9","x":520,"y":1120,"width":400,"height":400,"type":"file","file":"UNLaM/2026/1C/Diseño de Software/Teoría/Patrones GRASP.md"},
+		{"id":"2e143c608ffed11b","x":-420,"y":1600,"width":400,"height":400,"type":"file","file":"UNLaM/2026/1C/Diseño de Software/Teoría/Patrones GOF.md"}
+	],
+	"edges":[]
+}
